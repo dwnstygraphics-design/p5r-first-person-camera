@@ -3,11 +3,11 @@
 Requirements: .NET SDK 9.0 or newer (https://dotnet.microsoft.com/download), Windows, Linux or macOS.
 
 ```
-cd source
+cd p5r-first-person-camera   (repository root, or the "source" folder of the Nexus download)
 dotnet build -c Release
 ```
 
-The finished mod is written to `source/bin/mod/` (p5rpc.firstpersoncamera.dll, ModConfig.json and the
+The finished mod is written to `bin/mod/` (p5rpc.firstpersoncamera.dll, ModConfig.json and the
 Reloaded libraries). Copy that folder's contents into `Reloaded-II/Mods/p5rpc.firstpersoncamera/`.
 
 NuGet packages used (restored automatically): Reloaded.Memory.Sigscan 3.1.9,
