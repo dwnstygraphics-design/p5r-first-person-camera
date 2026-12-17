@@ -1,0 +1,32 @@
+{
+  "ModId": "p5rpc.firstpersoncamera",
+  "ModName": "First Person Camera (BETA)",
+  "ModAuthor": "Dwnsty",
+  "ModVersion": "0.21.0",
+  "ModDescription": "Play Persona 5 Royal in first person: field, conversations (speech bubbles), cutscenes, Mementos car and battle (beta). Toggle with R3 or F6. Settings: Configure Mod. GPL-3.0.",
+  "ModDll": "p5rpc.firstpersoncamera.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [
+    "camera"
+  ],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "p5rpc.firstpersoncamera.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks",
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "p5rpc.opengfd"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p5r.exe"
+  ],
+  "ProjectUrl": ""
+}

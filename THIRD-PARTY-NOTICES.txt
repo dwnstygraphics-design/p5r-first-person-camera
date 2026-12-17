@@ -1,0 +1,33 @@
+First Person Camera for Persona 5 Royal - third-party components
+=====================================================================
+
+This mod is licensed under the GNU General Public License v3.0 (LICENSE.txt).
+It is built with, and ships the following libraries of the Reloaded-II project
+(https://github.com/Reloaded-Project). They are redistributed unmodified.
+
+Bundled in this download:
+
+  Reloaded.Memory.dll                                  GNU GPL v3.0          (LICENSE.txt)
+      https://github.com/Reloaded-Project/Reloaded.Memory
+      (contains components from the Microsoft Community Toolkit under the MIT License)
+  Reloaded.Memory.Sigscan.dll                          GNU LGPL v3.0         (LICENSE-LGPL-3.0.txt)
+  Reloaded.Memory.Sigscan.Definitions.dll              GNU LGPL v3.0         (LICENSE-LGPL-3.0.txt)
+      https://github.com/Reloaded-Project/Reloaded.Memory.SigScan
+  Reloaded.Memory.SigScan.ReloadedII.Interfaces.dll    GNU LGPL v3.0 or later (LICENSE-LGPL-3.0.txt)
+  Reloaded.Hooks.Definitions.dll                       GNU LGPL v3.0         (LICENSE-LGPL-3.0.txt)
+      https://github.com/Reloaded-Project/Reloaded.Hooks
+  Reloaded.Hooks.ReloadedII.Interfaces.dll             GNU LGPL v3.0         (LICENSE-LGPL-3.0.txt)
+      https://github.com/Sewer56/Reloaded.SharedLib.Hooks
+
+Used at build time / runtime but not bundled:
+
+  Reloaded.Mod.Interfaces                              GNU GPL v3.0
+      https://github.com/Reloaded-Project/Reloaded-II
+  Reloaded-II mod template (files in source/Template)  part of Reloaded-II, GNU GPL v3.0
+  OpenGFD (separate Reloaded-II mod, required)         GNU LGPL v3.0, by Rirurin
+      https://github.com/rirurin/opengfd
+
+The GNU LGPL v3.0 is a set of additional permissions on top of the GNU GPL v3.0, so both texts
+are included (LICENSE.txt and LICENSE-LGPL-3.0.txt).
+
+Persona 5 Royal is (C) ATLUS / SEGA. This mod contains no game files.
